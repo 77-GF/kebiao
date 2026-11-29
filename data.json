@@ -1142,6 +1142,21 @@
       ],
       "color": "#e64980",
       "type": "plan"
+    },
+    {
+      "id": "mx1teart80x6",
+      "name": "郑创",
+      "teacher": "",
+      "room": "",
+      "note": "",
+      "day": 3,
+      "startSection": 3,
+      "endSection": 4,
+      "weeks": [
+        13
+      ],
+      "color": "#e64980",
+      "type": "plan"
     }
   ],
   "view": "week",
