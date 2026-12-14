@@ -1187,6 +1187,21 @@
       ],
       "color": "#e64980",
       "type": "plan"
+    },
+    {
+      "id": "mxmnj0sseoa2",
+      "name": "郑创",
+      "teacher": "",
+      "room": "",
+      "note": "10:30-12:30",
+      "day": 2,
+      "startSection": 3,
+      "endSection": 4,
+      "weeks": [
+        15
+      ],
+      "color": "#e64980",
+      "type": "plan"
     }
   ],
   "view": "week",
@@ -1234,5 +1249,5 @@
   ],
   "semesterStart": "2026-09-07",
   "totalWeeks": 20,
-  "viewWeek": 14
+  "viewWeek": null
 }
