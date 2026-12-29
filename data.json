@@ -1247,6 +1247,21 @@
       ],
       "color": "#e64980",
       "type": "plan"
+    },
+    {
+      "id": "my8j4cpa2nwi",
+      "name": "郑创",
+      "teacher": "",
+      "room": "",
+      "note": "10-13:30",
+      "day": 2,
+      "startSection": 3,
+      "endSection": 4,
+      "weeks": [
+        17
+      ],
+      "color": "#e64980",
+      "type": "plan"
     }
   ],
   "view": "week",
